@@ -1,0 +1,5 @@
+/Users/mac/Rough/product-service/src/main/java/com/microservices/learning/product/ProductServiceApplication.java
+/Users/mac/Rough/product-service/src/main/java/com/microservices/learning/product/controller/ProductController.java
+/Users/mac/Rough/product-service/src/main/java/com/microservices/learning/product/model/Product.java
+/Users/mac/Rough/product-service/src/main/java/com/microservices/learning/product/repository/ProductRepository.java
+/Users/mac/Rough/product-service/src/main/java/com/microservices/learning/product/service/ProductService.java

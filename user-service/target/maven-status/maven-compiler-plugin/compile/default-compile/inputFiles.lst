@@ -1,0 +1,5 @@
+/Users/mac/Rough/user-service/src/main/java/com/microservices/learning/user/UserServiceApplication.java
+/Users/mac/Rough/user-service/src/main/java/com/microservices/learning/user/controller/UserController.java
+/Users/mac/Rough/user-service/src/main/java/com/microservices/learning/user/model/User.java
+/Users/mac/Rough/user-service/src/main/java/com/microservices/learning/user/repository/UserRepository.java
+/Users/mac/Rough/user-service/src/main/java/com/microservices/learning/user/service/UserService.java
