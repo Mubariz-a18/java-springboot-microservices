@@ -12,7 +12,7 @@ This project implements a microservices architecture with the following componen
 │   (Port 8080)   │    │   (Port 8080)    │    │   (Port 8761)   │
 └─────────────────┘    └──────────────────┘    └─────────────────┘
                                 │
-                                ├──────────────────────┬─────────────────────
+                                ├──────────────────────┬──────────
                                 ▼                      ▼
                         ┌─────────────────┐    ┌─────────────────┐
                         │  User Service   │    │ Product Service │
